@@ -1,0 +1,151 @@
+Size,Bedrooms,Bathrooms,Age,Parking,Locality,Price (Lakhs)
+1273,3,3,11,1,Vrindavan Yojna,80.01
+2160,4,4,0,1,Alambagh,134.87
+1800,4,4,15,1,Telibagh,88.31
+887,2,2,7,0,Rajajipuram,42.55
+1094,2,2,17,1,Gomti Nagar,75.26
+2379,4,4,7,1,Mahanagar,198.56
+1004,2,2,4,1,Gomti Nagar Ext.,77.97
+1324,3,3,4,1,Mahanagar,128.09
+918,2,2,8,1,Jankipuram,51.96
+581,1,1,6,0,Telibagh,27.84
+3107,5,4,7,1,Jankipuram,165.8
+3272,5,4,0,1,Indira Nagar,222.63
+1516,3,3,16,1,Hazratganj,131.3
+1332,3,2,8,1,Indira Nagar,83.62
+968,2,1,21,1,Chowk,52.84
+1397,3,3,0,1,Vrindavan Yojna,100.12
+968,2,2,15,0,Vrindavan Yojna,56.3
+823,2,1,23,0,Rajajipuram,32.86
+614,1,1,10,0,Indira Nagar,33.66
+589,1,1,6,1,Jankipuram,32.78
+2316,4,3,12,1,Indira Nagar,130.7
+1307,3,2,5,1,Aliganj,98.9
+1091,2,2,12,0,Gomti Nagar Ext.,72.42
+2766,5,5,10,1,Hazratganj,238.06
+1472,3,3,13,1,Hazratganj,129.34
+1295,3,3,15,1,Vrindavan Yojna,80.99
+2279,4,3,12,1,Alambagh,116.52
+1471,3,2,5,1,Gomti Nagar,122.24
+2038,4,3,20,1,Gomti Nagar Ext.,129.81
+731,1,1,6,1,Indira Nagar,44.18
+3016,5,4,24,1,Jankipuram,143.14
+2179,4,3,8,1,Aliganj,158.9
+2042,4,4,21,1,Gomti Nagar,140.77
+2163,4,3,2,1,Gomti Nagar Ext.,175.8
+891,2,2,24,1,Rajajipuram,36.48
+897,2,2,21,1,Gomti Nagar Ext.,56.97
+1403,3,3,14,1,Hazratganj,126.67
+2178,4,4,12,1,Gomti Nagar,164.53
+1016,2,1,16,0,Hazratganj,77.82
+883,2,2,23,1,Telibagh,38.08
+1592,3,2,4,1,Aliganj,116.36
+967,2,2,14,1,Gomti Nagar,67.76
+876,2,1,21,0,Shaheed Path,46.49
+888,2,2,21,1,Shaheed Path,54.4
+656,1,1,1,0,Jankipuram,34.64
+1816,4,3,10,1,Telibagh,94.71
+962,2,1,0,1,Gomti Nagar,79.12
+961,2,1,6,1,Shaheed Path,71.16
+512,1,1,13,0,Vrindavan Yojna,28.91
+742,1,1,1,1,Gomti Nagar Ext.,57.36
+823,2,1,20,1,Gomti Nagar,55.67
+728,1,1,5,0,Aliganj,47.27
+1311,3,3,13,1,Indira Nagar,77.37
+641,1,1,3,0,Vrindavan Yojna,40.14
+510,1,1,17,1,Telibagh,22.63
+1522,3,2,16,1,Jankipuram,71.51
+1218,3,2,12,1,Shaheed Path,84.89
+1446,3,3,21,1,Aliganj,88.27
+1355,3,3,13,1,Gomti Nagar Ext.,100.13
+2190,4,3,6,1,Gomti Nagar,171.47
+654,1,1,16,0,Mahanagar,45.97
+703,1,1,2,0,Jankipuram,37.78
+1823,4,3,24,1,Rajajipuram,77.25
+1522,3,3,9,1,Aliganj,111.45
+2137,4,3,16,1,Chowk,127.34
+725,1,1,20,0,Gomti Nagar,43.29
+513,1,1,21,1,Alambagh,21.93
+3450,5,4,15,1,Telibagh,156.63
+1421,3,2,19,1,Gomti Nagar,92.16
+817,2,2,22,1,Aliganj,49.0
+3188,5,5,21,1,Mahanagar,233.81
+918,2,2,12,0,Rajajipuram,40.46
+911,2,2,24,1,Chowk,51.3
+1392,3,2,6,1,Shaheed Path,98.47
+921,2,2,19,1,Gomti Nagar,64.69
+1433,3,3,7,1,Vrindavan Yojna,101.22
+1040,2,2,8,1,Shaheed Path,69.28
+2573,5,4,24,1,Aliganj,153.92
+888,2,2,9,1,Indira Nagar,55.5
+1085,2,2,15,1,Alambagh,51.25
+1355,3,2,9,1,Telibagh,68.12
+1414,3,2,17,1,Alambagh,64.63
+2369,4,4,15,1,Gomti Nagar,167.56
+2130,4,3,10,1,Chowk,138.78
+2650,5,4,9,1,Mahanagar,236.0
+1225,3,2,0,1,Alambagh,71.05
+2399,4,4,13,1,Telibagh,118.26
+1351,3,2,6,1,Aliganj,97.76
+1001,2,2,2,0,Gomti Nagar Ext.,79.0
+1049,2,1,24,1,Mahanagar,70.7
+840,2,1,15,1,Alambagh,41.57
+2170,4,4,15,1,Gomti Nagar,158.01
+681,1,1,11,0,Alambagh,32.0
+1479,3,3,21,1,Vrindavan Yojna,84.42
+1094,2,2,15,0,Gomti Nagar Ext.,69.13
+1384,3,3,17,1,Gomti Nagar,94.56
+1069,2,2,4,1,Gomti Nagar Ext.,80.9
+2007,4,3,0,1,Gomti Nagar,176.42
+861,2,1,17,1,Aliganj,51.63
+1006,2,2,9,0,Indira Nagar,54.98
+2248,4,3,5,1,Gomti Nagar Ext.,170.35
+1027,2,2,1,1,Shaheed Path,75.67
+1558,3,3,2,1,Gomti Nagar,132.66
+831,2,2,14,0,Gomti Nagar,61.07
+835,2,2,16,1,Shaheed Path,54.83
+975,2,2,14,1,Rajajipuram,45.47
+908,2,2,8,1,Jankipuram,53.59
+1804,4,3,9,1,Aliganj,129.08
+701,1,1,21,0,Alambagh,26.11
+1598,3,3,22,1,Chowk,82.6
+851,2,2,13,1,Shaheed Path,57.01
+1923,4,4,17,1,Gomti Nagar,131.52
+834,2,2,14,0,Gomti Nagar Ext.,53.86
+978,2,1,13,1,Gomti Nagar Ext.,67.3
+1042,2,1,19,1,Mahanagar,76.14
+1517,3,2,18,1,Chowk,84.76
+1575,3,2,18,0,Aliganj,95.49
+698,1,1,4,0,Rajajipuram,30.82
+990,2,2,14,0,Aliganj,64.2
+913,2,2,18,0,Chowk,50.07
+917,2,2,5,0,Indira Nagar,56.19
+2176,4,3,3,1,Shaheed Path,166.04
+1022,2,2,18,1,Rajajipuram,45.26
+1213,3,3,21,1,Alambagh,55.42
+1351,3,2,12,1,Shaheed Path,90.3
+1016,2,2,17,1,Rajajipuram,44.98
+1530,3,3,5,1,Alambagh,85.41
+1892,4,3,12,1,Jankipuram,101.41
+2359,4,3,17,1,Chowk,139.66
+1508,3,2,1,0,Chowk,100.13
+2070,4,3,24,1,Indira Nagar,107.94
+1999,4,3,5,1,Shaheed Path,147.21
+1282,3,3,2,1,Indira Nagar,86.04
+2007,4,3,18,1,Jankipuram,96.27
+728,1,1,14,0,Alambagh,30.44
+2017,4,3,15,1,Aliganj,124.99
+1590,3,2,21,1,Aliganj,94.06
+1438,3,2,5,1,Chowk,101.62
+1351,3,3,7,1,Rajajipuram,71.9
+1376,3,2,3,1,Mahanagar,122.82
+688,1,1,22,0,Rajajipuram,24.83
+539,1,1,16,1,Hazratganj,41.73
+858,2,2,8,1,Vrindavan Yojna,58.37
+1295,3,2,18,1,Gomti Nagar,92.64
+3444,5,4,10,1,Alambagh,171.68
+521,1,1,0,0,Mahanagar,44.39
+1481,3,3,8,1,Gomti Nagar Ext.,114.88
+1307,3,3,13,1,Gomti Nagar,97.75
+1092,2,2,14,0,Telibagh,51.56
+1370,3,2,13,1,Vrindavan Yojna,86.31

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucknow Property Valuation Model</title>
+  
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --secondary: #a855f7;
+      --bg-dark: #09090b;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --glow: rgba(99, 102, 241, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.12) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(236, 72, 153, 0.05) 0px, transparent 50%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--text-main);
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      position: relative;
+      overflow: hidden;
+      animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -150%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.05),
+        transparent
+      );
+      transition: 0.5s;
+      pointer-events: none;
+    }
+
+    .container:hover::before {
+      left: 150%;
+      transition: 1.2s;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #fff 30%, #a1a1aa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 35px;
+      font-weight: 300;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px 24px;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .container {
+        padding: 24px;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 600px) {
+      .form-group.full-width {
+        grid-column: span 1;
+      }
+    }
+
+    label {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    input, select {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--text-main);
+      font-size: 1rem;
+      font-weight: 400;
+      outline: none;
+      transition: all 0.25s ease;
+      width: 100%;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--primary);
+      background: rgba(255, 255, 255, 0.06);
+      box-shadow: 0 0 0 4px var(--glow);
+    }
+
+    select option {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+    }
+
+    button {
+      grid-column: span 2;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: white;
+      border: none;
+      border-radius: 14px;
+      padding: 16px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      margin-top: 15px;
+      box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+    }
+
+    @media (max-width: 600px) {
+      button {
+        grid-column: span 1;
+      }
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 25px rgba(99, 102, 241, 0.35);
+      filter: brightness(1.1);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    #result-card {
+      margin-top: 30px;
+      background: rgba(99, 102, 241, 0.06);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      display: none;
+      transform: scale(0.95);
+      opacity: 0;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #result-card.show {
+      display: block;
+      animation: scaleUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .result-title {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .result-price {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #34d399;
+      text-shadow: 0 0 20px rgba(52, 211, 153, 0.2);
+    }
+
+    .result-details {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scaleUp {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Input arrows styling for dark mode */
+    input[type=number]::-webkit-inner-spin-button, 
+    input[type=number]::-webkit-outer-spin-button { 
+      -webkit-appearance: none; 
+      margin: 0; 
+    }
+    input[type=number] {
+      -moz-appearance: textfield;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Lucknow Property Valuation</h1>
+    <div class="subtitle">Predicting rates based on 2026 inflation standard and locality indices</div>
+
+    <form id="priceForm">
+      <div class="form-grid">
+        
+        <div class="form-group">
+          <label for="size">Size (Sq. Ft.)</label>
+          <input type="number" id="size" placeholder="e.g. 1200" min="200" max="10000" required>
+        </div>
+
+        <div class="form-group">
+          <label for="locality">Locality</label>
+          <select id="locality" required>
+            <option value="Hazratganj">Hazratganj (Premium)</option>
+            <option value="Mahanagar">Mahanagar</option>
+            <option value="Gomti Nagar">Gomti Nagar</option>
+            <option value="Gomti Nagar Ext.">Gomti Nagar Ext.</option>
+            <option value="Aliganj">Aliganj</option>
+            <option value="Shaheed Path">Shaheed Path</option>
+            <option value="Vrindavan Yojna">Vrindavan Yojna</option>
+            <option value="Chowk">Chowk (Heritage)</option>
+            <option value="Indira Nagar">Indira Nagar</option>
+            <option value="Jankipuram">Jankipuram</option>
+            <option value="Alambagh">Alambagh</option>
+            <option value="Telibagh">Telibagh</option>
+            <option value="Rajajipuram">Rajajipuram</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="bedrooms">Bedrooms (BHK)</label>
+          <input type="number" id="bedrooms" placeholder="e.g. 3" min="1" max="10" required>
+        </div>
+
+        <div class="form-group">
+          <label for="bathrooms">Bathrooms</label>
+          <input type="number" id="bathrooms" placeholder="e.g. 2" min="1" max="10" required>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age of Property (Years)</label>
+          <input type="number" id="age" placeholder="e.g. 2 (0 for New)" min="0" max="100" required>
+        </div>
+
+        <div class="form-group">
+          <label for="parking">Reserved Parking</label>
+          <select id="parking" required>
+            <option value="1">Available (Yes)</option>
+            <option value="0">Not Available (No)</option>
+          </select>
+        </div>
+
+        <button type="submit" id="submitBtn">Calculate Value</button>
+      </div>
+    </form>
+
+    <div id="result-card">
+      <div class="result-title">Estimated Market Valuation</div>
+      <div class="result-price" id="predictedPrice">₹0.00 Lakhs</div>
+      <div class="result-details" id="valuationDetails">Rates are calculated using 2026 inflation adjusting indices.</div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("priceForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const submitBtn = document.getElementById("submitBtn");
+      const resultCard = document.getElementById("result-card");
+      const predictedPrice = document.getElementById("predictedPrice");
+      const valuationDetails = document.getElementById("valuationDetails");
+
+      // Visual loading state
+      submitBtn.innerText = "Analyzing Market Data...";
+      submitBtn.disabled = true;
+
+      const size = parseInt(document.getElementById("size").value);
+      const bedrooms = parseInt(document.getElementById("bedrooms").value);
+      const bathrooms = parseInt(document.getElementById("bathrooms").value);
+      const age = parseInt(document.getElementById("age").value);
+      const parking = parseInt(document.getElementById("parking").value);
+      const locality = document.getElementById("locality").value;
+
+      const inputData = {
+        size,
+        bedrooms,
+        bathrooms,
+        age,
+        parking,
+        locality
+      };
+
+      fetch("/predict", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(inputData)
+      })
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("Prediction API error");
+        }
+        return response.json();
+      })
+      .then(data => {
+        // Reset button state
+        submitBtn.innerText = "Calculate Value";
+        submitBtn.disabled = false;
+
+        // Display results with animation
+        predictedPrice.innerText = `₹${data.price.toFixed(2)} Lakhs`;
+        
+        // Show CRr/Lakh conversions
+        if (data.price >= 100) {
+          const crVal = (data.price / 100).toFixed(2);
+          predictedPrice.innerText = `₹${crVal} Crore`;
+        }
+
+        // Context details
+        const ratePerSqft = Math.round((data.price * 100000) / size);
+        valuationDetails.innerText = `Approx. rate: ₹${ratePerSqft.toLocaleString('en-IN')}/sqft. Model choice: Auto-optimized standard.`;
+
+        // Render card
+        resultCard.style.display = "block";
+        setTimeout(() => {
+          resultCard.classList.add("show");
+        }, 50);
+      })
+      .catch(error => {
+        console.error("Error:", error);
+        submitBtn.innerText = "Calculate Value";
+        submitBtn.disabled = false;
+        
+        predictedPrice.innerText = "Prediction Error";
+        predictedPrice.style.color = "#f87171";
+        valuationDetails.innerText = "Could not connect to predictive server. Please make sure Flask backend is running.";
+        
+        resultCard.style.display = "block";
+        setTimeout(() => {
+          resultCard.classList.add("show");
+        }, 50);
+      });
+    });
+  </script>
+</body>
+</html>
